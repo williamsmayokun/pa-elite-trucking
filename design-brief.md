@@ -1,0 +1,24 @@
+# P&A Elite Trucking Inc. — Design brief
+
+- **Design read:** A dependable Monroe, North Carolina trucking company site for shippers and businesses evaluating a carrier; the emotional register is calm confidence, operational clarity, and accountable service.
+- **Concept spine:** The Freight Route Record — each section feels like a leg in a well-documented shipment, using route lines, waypoint marks, freight photography, and restrained dispatch-style details.
+- **Delivery tier:** editorial — a high-craft, non-animated B2B website with bespoke photography, clear typography, structured information, and restrained interaction.
+- **Animation mode:** non-animated — user picked Non-animated at intake.
+- **Theme paradigm:** Pristine Light, with cool mist-white surfaces and deep pine-green anchors.
+- **Locked palette:** pine `#153B35`, mist `#F2F5F3`, slate `#65736E`, charcoal `#202B28`, silver `#C8D1CD`, white `#FFFFFF`. Pine is the single accent: it connects the brand to reliability and the road-side landscape without using the overused trucking orange/black trope.
+- **Locked type:** Cabinet Grotesk for display + Inter Tight for body and utility labels; both sans-serif for a modern, legible B2B voice.
+- **Typography character:** refined grotesk with compact route-record micro-labels and strong, short headlines.
+- **Background character:** solid with soft ambient depth, plus graded documentary freight photography.
+- **Hero architecture:** massive image-first with restrained text; full-width flatbed truck landscape as the dominant image, copy in a clean overlaid lower-left panel, no left-text/right-image split.
+- **Section system:** alternating editorial blocks and Swiss grid discipline; each section gets a distinct composition and layout family.
+- **Signature components:** vertical route rhythm lines, layered image crop frames, split testimonial wall, oversized single-line service CTA banner.
+- **Narrative spine:** journey / waypoints, expressed through small route markers and concise shipment-stage language.
+- **Second-read moment:** narrow vertical side-rail note reading “MONROE, NORTH CAROLINA” beside the equipment feature.
+- **Section plan:** (1) hero, full-bleed image-first; (2) services, asymmetric editorial list; (3) equipment, large photo with technical fact panel; (4) company trust, full-width statement with restrained detail strip; (5) review, split quote wall; (6) contact, strong pine CTA panel with a simple quote-request form.
+- **Mobile framing:** nav collapses to a compact menu; hero image remains landscape with readable text panel; all multi-column layouts stack in source order; form fields remain full-width and comfortably tappable.
+- **Asset plan:** two hero candidates; one equipment detail photograph; one freight/flatbed cargo photograph; one company/driver-at-work documentary image (not a claimed employee portrait); one muted route-map texture; one pine/silver material plate; logo/monogram family; custom 6-glyph icon sheet; 1200x630 OG cover; favicon and app icons.
+- **CTA inventory:** “Request a Quote” (primary, filled pine button); “Call (512) 787-1625” (secondary, underlined text link); “Explore Services” (quiet inline arrow link); “Send Quote Request” (form submit, framed pine panel button).
+- **Known facts allowed in copy:** business name P&A Elite Trucking Inc.; address 1810 Love Rd, Monroe, NC 28110, USA; phone (512) 787-1625; veteran-owned designation shown in the business profile; Google profile rating 5.0 from 34 reviews; profile description mentions a 2017 Western Star with 48-foot flatbed air ride; one visible customer review says “One of the best I've ever met. Honest and great communication.”
+- **Unverified / do not invent:** service area, operating hours, email, dispatch contact, certifications, fleet size, years in business, insurance limits, lane coverage, cargo specialties, on-time percentages, customer counts, and any service not supported by the profile. Quote form should request details without promising service availability.
+- **Lead capture:** accessible quote form (name, company, email, phone, origin, destination, freight details, preferred timing) that composes a prefilled email only if the visitor has an email client; also provide click-to-call. Do not claim submissions are stored or sent to a server.
+- **Copy guardrails:** no fake metrics, no invented testimonials, no unverified service claims, no invented email/social accounts. Explain that the company can review shipment details and respond about availability.
